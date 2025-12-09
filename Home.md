@@ -13,3 +13,6 @@ required.
 4. The above materials should be included in a set of slides that make up the presentation.
 5. All the materials should be uploaded to a shared team GitHub repository. The instructor and the TAs
 should be provided access to the repository.
+
+# Slides
+[Canva Slides](https://www.canva.com/design/DAG2QqK-cEc/hpZs1vmALlOof6ZosnhEzQ/edit?utm_content=DAG2QqK-cEc&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
